@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Upload TC of Vision International School of Excellence</title>
+        
+        <style type="text/css">
+            #mainContainer {
+                margin: 0 auto 0 auto; 
+                width: auto; height: auto;
+                text-align: center;
+            }
+            #mainContainer #uploadContainer {
+                width: 480px; margin: 0 auto 0 auto; 
+                background-color: aliceblue;
+                text-align: left;
+                padding-left: 5%; 
+                padding-top: 50px; padding-bottom: 50px; 
+                margin-top: 10px;
+            }
+            #uploadContainerChild {
+
+                width: 300px; margin: 0 auto 0 auto; 
+            }
+        
+        </style>
+    </head>
+    <body>
+        <div id="mainContainer">
+            <header>
+                
+            </header> 
+            <div id="uploadContainer">
+                <div id="uploadContainerChild">
+                <h3>Please Fullup the details below...  </h3> 
+                <form action="uploading.php" method="post" enctype="multipart/form-data">
+                    <p></p><input type="text" name="txt_studentName" placeholder="Student Fullname">
+                    <br>
+                    <input type="text" name="txt_studentGRNo" placeholder="Student GR Number"> 
+                    <br>
+                    <input type="text" name="txt_studentPassword" placeholder="Student Password"> 
+                    <br>
+                    <input type="file" name="tc_file">
+                    <br> <br> 
+                    <input type="submit" name="upload" value="Upload">
+                </form>
+                </div> 
+            </div>
+            <footer>
+            
+            </footer>
+        </div>
+    </body>
+</html>

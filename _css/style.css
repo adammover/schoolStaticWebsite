@@ -1,0 +1,196 @@
+body { 
+	font-family: "Quicksand", sans-serif;
+	font-optical-sizing: auto;
+	font-style: normal; 
+	font-weight: 400;
+} 
+
+.header-container {
+    padding-left: 0;
+    padding-right: 0; 
+}
+
+.middle-container1, .footer-container {  
+	
+	/*LIGHT THEME GRADIENT*/
+	/*background: linear-gradient(-45deg, #9b9397, #dbd2d7, #4497b8);*/
+	background: linear-gradient(-45deg, #a8748e, #e4e9f3 , #4497b8);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite; 
+
+	/*DARK THEME GRADIENT*/
+	/*background: linear-gradient(-45deg, #c9c9c9, #3d3d3d, #0f0f0f); 
+	background-size: 400% 400%; 
+	animation: gradient 15s ease infinite;*/
+
+
+	/*background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;*/ 
+} 
+
+.middle-container1 .img-middle {   
+    border-radius: 3% 10% 5% 5%; 
+	-webkit-box-shadow: -4px 4px 26px 4px rgba(17, 9, 9, 0.95); 
+	box-shadow: -4px 4px 26px 4px rgba(0,0,0,0.95); 
+
+	transform: perspective(300px) rotate3d(1, 0, 1, 5deg); 
+
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+
+	animation: effect3d-2 2s ease-in-out infinite; 
+	-webkit-animation: effect3d 2s ease-in-out 2s infinite;
+	animation-iteration-count: 2;
+
+}
+
+@keyframes effect3d-2 {
+	0% {
+		transform: perspective(500px) rotate3d(0.6, 0, 0.7, 5deg);
+	}
+	50% {
+		transform: perspective(500px) rotate3d(0.6, 0, 0.7, 1deg);
+	}
+	100% {
+		transform: perspective(500px) rotate3d(0.6, 0, 0.7, 5deg);
+	}
+}
+
+.card-bus-img-top {
+	position: absolute;
+	height: 100px; width: 200px;
+	left: -200px; /* Start position off-screen */
+	top: 60%; /* Center vertically */
+
+	/*animation from left to right only two times delay 2 seconds*/
+	animation: busMove 8s linear 2s infinite;
+	animation-iteration-count: 1;
+}
+
+@keyframes busMove {
+	0% { left: -200px; }
+	100% { left: 100%; }
+}
+
+.img-middle:hover { 
+	transform: perspective(300px) rotate3d(1, 0, 1, 10deg); 
+	-webkit-box-shadow: -4px 4px 26px 4px rgba(17, 9, 9, 0.95); 
+	box-shadow: -4px 4px 26px 4px rgba(0,0,0,0.95); 
+	transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+.hero-button:hover {
+	transform: perspective(300px) rotate3d(1, 0, 1, 6deg); 
+	-webkit-box-shadow: -4px 4px 26px 4px rgba(17, 9, 9, 0.95); 
+	box-shadow: -4px 4px 26px 4px rgba(0,0,0,0.95); 
+	transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+.effect-3d:hover {
+	transform: perspective(300px) rotate3d(1, 0, 1, 10deg);
+	-webkit-box-shadow: -4px 4px 26px 4px rgba(17, 9, 9, 0.95); 
+	box-shadow: -4px 4px 26px 4px rgba(0,0,0,0.95); 
+	transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+.effect-3d {
+	transform: perspective(500px) rotate3d(0.6, 0, 0.7, 1deg);
+	transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+
+	/*add animation to the effect-3d class*/
+	animation: effect3d 2s ease-in-out infinite; 
+	-webkit-animation: effect3d 2s ease-in-out 3s infinite;
+	animation-iteration-count: 2;
+
+} 
+
+@keyframes effect3d {
+	0% {
+		transform: perspective(500px) rotate3d(0.6, 0, 0.7, 1deg);
+	}
+	50% {
+		transform: perspective(500px) rotate3d(0.6, 0, 0.7, 5deg);
+	}
+	100% {
+		transform: perspective(500px) rotate3d(0.6, 0, 0.7, 1deg);
+	}
+}
+
+.effect-shadow {
+
+	-webkit-box-shadow: -4px 4px 26px 4px rgba(17, 9, 9, 0.85); 
+	box-shadow: -4px 4px 26px 4px rgba(0,0,0,0.85); 
+}
+
+.effect-bg1 {
+	
+	background: linear-gradient(-45deg, #b8ff34, #fbfcff , #fcff54);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+}
+
+.effect-bg2 {
+	
+	background: linear-gradient(-45deg, #dae7c2, #fbfcff , #eaebae);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+}
+
+.middle-container2 {
+	
+} 
+
+.middle-container3 {
+	background-color: #e4e9f3;
+	margin: 0;
+}
+
+#middleBlock1 {
+	
+}
+
+#middleBlock2 {
+	background-color: #edf1f7;
+}
+
+.hero-section3 {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding: 0px 20px;
+}
+
+.hero-section3 img {
+	border-radius: 10%;
+	border-radius: 20% 5% 20% 5%; 
+	margin-bottom: 1rem;
+} 
+
+.extra-blocks-above-footer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	padding: 20px;
+	background: linear-gradient(-45deg, #a8748e, #e4e9f3 , #4497b8);
+	background-color: #e4e9f3 !important; /* Light background for contrast */ 
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}

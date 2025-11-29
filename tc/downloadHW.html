@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Download TC of Vision International School of Excellence</title>
+        
+        <style type="text/css"> 
+
+            #mainContainer {
+                margin: 0 auto 0 auto; 
+                width: auto; height: auto;
+                text-align: center;
+            }
+            #mainContainer #downloadContainer {
+                width: 480px; margin: 0 auto 0 auto; 
+                background-color: aliceblue; 
+                text-align: left;
+                padding-left: 5%; 
+                padding-top: 50px; padding-bottom: 50px; 
+                margin-top: 10px; 
+            }
+            #downloadContainerChild {
+
+                width: 300px; margin: 0 auto 0 auto; 
+            }
+        
+        </style>
+    </head>
+    <body>
+        <div id="mainContainer">
+            <header>
+                
+            </header> 
+            <div id="downloadContainer">
+                <div id="downloadContainerChild">
+                <h3>Please Fuillup the details to download the homework.</h3> 
+                <br>
+                <form action="homeworkCr.php" target="_self" method="post" enctype="multipart/form-data"> 
+                    Select Class-<select name="select_class">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option> 
+                        <option>5</option> 
+                        <option>6</option> 
+                        <option>7</option> 
+                        <option>8</option> 
+                        <option>9</option> 
+                        <option>10</option>
+                        <option>11-Comm.</option>
+                        <option>11-Sci.</option>
+                        <option>12-Comm.</option>
+                        <option>12-Sci.</option>
+                    </select> 
+                    <br><br>
+                    <input type="text" name="txt_studentGRNo" placeholder="Enter GR Number"> 
+                    <br><br>
+                    <input type="password" name="txt_studentPassword" placeholder="Enter Password"> 
+                    <br>
+                    <br>
+                    <input type="submit" name="upload" value="Download TC"> 
+                </form>
+
+                </div> 
+            </div>
+            <footer>
+            
+            </footer>
+        </div>
+    </body>
+</html>
